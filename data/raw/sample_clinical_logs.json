@@ -1,0 +1,52 @@
+[
+  {
+    "record_id": "REC-1001",
+    "patient_id": "PT-4821",
+    "timestamp": "2026-08-25T08:30:00Z",
+    "raw_text": "PATIENT PRESENTED WITH ACUTE PHARYNGITIS AND FEVER.   START PATIENT ON AMOXICILLIN 500MG PO BID FOR 10 DAYS . ALSO PRESCRIBED ACETAMINOPHEN 650 MG PO Q6H PRN FOR PAIN/FEVER . RE-EVALUATE IF SYMPTOMS WORSEN.",
+    "metadata": {
+      "department": "Urgent Care",
+      "physician": "Dr. Sarah Lin, MD"
+    }
+  },
+  {
+    "record_id": "REC-1002",
+    "patient_id": "PT-9032",
+    "timestamp": "2026-08-26T11:15:00Z",
+    "raw_text": "follow-up for type 2 diabetes and hypertension . \n\npatient reports compliance . Adjusting regimen: Increase metformin 1000 mg twice daily with meals.   Continue lisinopril 20mg once daily in the morning . Add atorvastatin 40 mg PO QHS for hyperlipidemia.",
+    "metadata": {
+      "department": "Internal Medicine",
+      "physician": "Dr. Robert Vance, MD"
+    }
+  },
+  {
+    "record_id": "REC-1003",
+    "patient_id": "PT-1159",
+    "timestamp": "2026-08-27T14:45:00Z",
+    "raw_text": "EMERGENCY DEPARTMENT ADMISSION NOTE:\n----------------------------------------\nPatient arrived with severe chest pain . ECG performed . Administered 10 mg morphine IV STAT . Patient stabilized . Prescribed aspirin 81 mg daily and ordered cardiology consult.",
+    "metadata": {
+      "department": "Emergency Department",
+      "physician": "Dr. Marcus Reed, MD"
+    }
+  },
+  {
+    "record_id": "REC-1004",
+    "patient_id": "PT-7721",
+    "timestamp": "2026-08-28T09:00:00Z",
+    "raw_text": "PULMONOLOGY CLINIC VISIT: \nAsthma exacerbation secondary to URI . \nPrescribed albuterol 2 puffs every 4 hours PRN for shortness of breath . \nAlso starting prednisone 40 mg oral once daily tapering over 5 days . Refill fluticasone 100 mcg 1 inhalation BID .",
+    "metadata": {
+      "department": "Pulmonology",
+      "physician": "Dr. Elena Gomez, MD"
+    }
+  },
+  {
+    "record_id": "REC-1005",
+    "patient_id": "PT-3304",
+    "timestamp": "2026-08-29T10:00:00Z",
+    "raw_text": "Routine endocrine evaluation. Patient has hypothyroidism. \nUpdated levothyroxine .5 mg PO QD. (Note: titrated from .25 mg). Patient instructed to take 30 minutes before breakfast with water.",
+    "metadata": {
+      "department": "Endocrinology",
+      "physician": "Dr. Kevin Patel, MD"
+    }
+  }
+]

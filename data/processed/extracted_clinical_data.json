@@ -1,0 +1,200 @@
+{
+  "pipeline_name": "Biomedical NLP & ETL Pipeline",
+  "version": "1.0.0",
+  "processed_at": "2026-08-29T17:40:16.616376+00:00",
+  "total_records": 5,
+  "total_medications_extracted": 11,
+  "records": [
+    {
+      "record_id": "REC-1001",
+      "patient_id": "PT-4821",
+      "timestamp": "2026-08-25T08:30:00Z",
+      "original_text": "PATIENT PRESENTED WITH ACUTE PHARYNGITIS AND FEVER.   START PATIENT ON AMOXICILLIN 500MG PO BID FOR 10 DAYS . ALSO PRESCRIBED ACETAMINOPHEN 650 MG PO Q6H PRN FOR PAIN/FEVER . RE-EVALUATE IF SYMPTOMS WORSEN.",
+      "cleaned_text": "Patient presented with acute pharyngitis and fever. Start patient on amoxicillin 500 mg PO BID for 10 days. Also prescribed acetaminophen 650 mg PO Q6H PRN for pain/fever. Re-evaluate if symptoms worsen.",
+      "medications_count": 2,
+      "medications": [
+        {
+          "drug_name": "Amoxicillin",
+          "dosage": {
+            "amount": "500",
+            "unit": "mg",
+            "frequency": "Twice daily (BID)",
+            "route": "Oral (PO)",
+            "raw_mention": "amoxicillin 500 mg PO BID"
+          },
+          "confidence": 0.95
+        },
+        {
+          "drug_name": "Acetaminophen",
+          "dosage": {
+            "amount": "650",
+            "unit": "mg",
+            "frequency": "Four times daily (QID)",
+            "route": "Oral (PO)",
+            "raw_mention": "acetaminophen 650 mg PO Q6H"
+          },
+          "confidence": 0.95
+        }
+      ],
+      "metadata": {
+        "department": "Urgent Care",
+        "physician": "Dr. Sarah Lin, MD"
+      }
+    },
+    {
+      "record_id": "REC-1002",
+      "patient_id": "PT-9032",
+      "timestamp": "2026-08-26T11:15:00Z",
+      "original_text": "follow-up for type 2 diabetes and hypertension . \n\npatient reports compliance . Adjusting regimen: Increase metformin 1000 mg twice daily with meals.   Continue lisinopril 20mg once daily in the morning . Add atorvastatin 40 mg PO QHS for hyperlipidemia.",
+      "cleaned_text": "Follow-up for type 2 diabetes and hypertension.\n\nPatient reports compliance. Adjusting regimen: increase metformin 1000 mg twice daily with meals. Continue lisinopril 20 mg once daily in the morning. Add atorvastatin 40 mg PO QHS for hyperlipidemia.",
+      "medications_count": 3,
+      "medications": [
+        {
+          "drug_name": "Metformin",
+          "dosage": {
+            "amount": "1000",
+            "unit": "mg",
+            "frequency": "Twice daily (BID)",
+            "route": null,
+            "raw_mention": "metformin 1000 mg twice daily"
+          },
+          "confidence": 0.95
+        },
+        {
+          "drug_name": "Lisinopril",
+          "dosage": {
+            "amount": "20",
+            "unit": "mg",
+            "frequency": "Once daily (QD)",
+            "route": null,
+            "raw_mention": "lisinopril 20 mg once daily"
+          },
+          "confidence": 0.95
+        },
+        {
+          "drug_name": "Atorvastatin",
+          "dosage": {
+            "amount": "40",
+            "unit": "mg",
+            "frequency": "At bedtime (QHS)",
+            "route": "Oral (PO)",
+            "raw_mention": "atorvastatin 40 mg PO QHS"
+          },
+          "confidence": 0.95
+        }
+      ],
+      "metadata": {
+        "department": "Internal Medicine",
+        "physician": "Dr. Robert Vance, MD"
+      }
+    },
+    {
+      "record_id": "REC-1003",
+      "patient_id": "PT-1159",
+      "timestamp": "2026-08-27T14:45:00Z",
+      "original_text": "EMERGENCY DEPARTMENT ADMISSION NOTE:\n----------------------------------------\nPatient arrived with severe chest pain . ECG performed . Administered 10 mg morphine IV STAT . Patient stabilized . Prescribed aspirin 81 mg daily and ordered cardiology consult.",
+      "cleaned_text": "Emergency department admission note:\n\nPatient arrived with severe chest pain. ECG performed. Administered 10 mg morphine IV STAT. Patient stabilized. Prescribed aspirin 81 mg daily and ordered cardiology consult.",
+      "medications_count": 2,
+      "medications": [
+        {
+          "drug_name": "Aspirin",
+          "dosage": {
+            "amount": "81",
+            "unit": "mg",
+            "frequency": "Once daily (QD)",
+            "route": null,
+            "raw_mention": "aspirin 81 mg daily"
+          },
+          "confidence": 0.95
+        },
+        {
+          "drug_name": "Morphine",
+          "dosage": {
+            "amount": "10",
+            "unit": "mg",
+            "frequency": "Immediately (STAT)",
+            "route": "Intravenous (IV)",
+            "raw_mention": "Administered 10 mg morphine IV STAT"
+          },
+          "confidence": 0.9
+        }
+      ],
+      "metadata": {
+        "department": "Emergency Department",
+        "physician": "Dr. Marcus Reed, MD"
+      }
+    },
+    {
+      "record_id": "REC-1004",
+      "patient_id": "PT-7721",
+      "timestamp": "2026-08-28T09:00:00Z",
+      "original_text": "PULMONOLOGY CLINIC VISIT: \nAsthma exacerbation secondary to URI . \nPrescribed albuterol 2 puffs every 4 hours PRN for shortness of breath . \nAlso starting prednisone 40 mg oral once daily tapering over 5 days . Refill fluticasone 100 mcg 1 inhalation BID .",
+      "cleaned_text": "Pulmonology clinic visit:\nAsthma exacerbation secondary to URI.\nPrescribed albuterol 2 puffs every 4 hours PRN for shortness of breath.\nAlso starting prednisone 40 mg oral once daily tapering over 5 days. Refill fluticasone 100 mcg 1 inhalation BID.",
+      "medications_count": 3,
+      "medications": [
+        {
+          "drug_name": "Albuterol",
+          "dosage": {
+            "amount": "2",
+            "unit": "puffs",
+            "frequency": "every 4 hours",
+            "route": null,
+            "raw_mention": "albuterol 2 puffs every 4 hours"
+          },
+          "confidence": 0.95
+        },
+        {
+          "drug_name": "Prednisone",
+          "dosage": {
+            "amount": "40",
+            "unit": "mg",
+            "frequency": "Once daily (QD)",
+            "route": "Oral (PO)",
+            "raw_mention": "prednisone 40 mg oral once daily"
+          },
+          "confidence": 0.95
+        },
+        {
+          "drug_name": "Fluticasone",
+          "dosage": {
+            "amount": "100",
+            "unit": "mcg",
+            "frequency": "Twice daily (BID)",
+            "route": "Inhalation",
+            "raw_mention": "fluticasone 100 mcg"
+          },
+          "confidence": 0.95
+        }
+      ],
+      "metadata": {
+        "department": "Pulmonology",
+        "physician": "Dr. Elena Gomez, MD"
+      }
+    },
+    {
+      "record_id": "REC-1005",
+      "patient_id": "PT-3304",
+      "timestamp": "2026-08-29T10:00:00Z",
+      "original_text": "Routine endocrine evaluation. Patient has hypothyroidism. \nUpdated levothyroxine .5 mg PO QD. (Note: titrated from .25 mg). Patient instructed to take 30 minutes before breakfast with water.",
+      "cleaned_text": "Routine endocrine evaluation. Patient has hypothyroidism.\nUpdated levothyroxine 0.5 mg PO QD. (Note: titrated from 0.25 mg). Patient instructed to take 30 minutes before breakfast with water.",
+      "medications_count": 1,
+      "medications": [
+        {
+          "drug_name": "Levothyroxine",
+          "dosage": {
+            "amount": "0.5",
+            "unit": "mg",
+            "frequency": "Once daily (QD)",
+            "route": "Oral (PO)",
+            "raw_mention": "levothyroxine 0.5 mg PO QD"
+          },
+          "confidence": 0.95
+        }
+      ],
+      "metadata": {
+        "department": "Endocrinology",
+        "physician": "Dr. Kevin Patel, MD"
+      }
+    }
+  ]
+}
